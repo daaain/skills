@@ -1,2 +1,3 @@
 .claude/settings.local.json
 mods/*/.claude-plugin/types/
+.DS_Store
